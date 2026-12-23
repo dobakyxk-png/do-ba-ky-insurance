@@ -5,3 +5,6 @@ backend/dist/
 backend/.env
 *.log
 .vite/
+
+.vercel
+.env*
